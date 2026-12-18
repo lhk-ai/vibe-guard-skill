@@ -1,4 +1,4 @@
-# vibe-guard-skill｜给小白用的本地 AI 编程防翻车 Skill
+# vibe-guard-skill｜给小白用的AI 编程 Skill
 
 > **有想法、但不懂代码？** 把这套精简的 Agent Skill（`large-project-dev`）装进本地 AI 编程工具（Cursor / Claude Code / Codex / Trae 等）后，AI 会全程用**大白话**带你把灵感做成靠谱程序——底层工程规范、安全兜底、代码拆分和「游戏存档式」备份交给 AI 默默守住，你只管决定**做什么、体验好不好、要不要花钱**。
 
