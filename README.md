@@ -106,7 +106,7 @@ python3 skills/large-project-dev/scripts/check_file_lines.py .
 ## 开源协议
 
 本项目采用 [MIT License](LICENSE) 开源，欢迎自由使用、按习惯微调或分享给身边的朋友。
-如果觉得本项目好用的话可以请作者整根华子，非常感谢
-<img width="1213" height="1213" alt="mm_reward_qrcode_1797689875335" src="https://github.com/user-attachments/assets/64fff8a4-34ca-4627-9bec-8011b09e1898" />
-<img width="1260" height="1890" alt="1797689827367" src="https://github.com/user-attachments/assets/332db812-cbff-4154-a5ff-3924b10ecf81" />
+>如果觉得本项目好用的话可以请作者整根华子，非常感谢
+<img width="600" height="600" alt="mm_reward_qrcode_1797689875335" src="https://github.com/user-attachments/assets/64fff8a4-34ca-4627-9bec-8011b09e1898" />
+<img width="630" height="945" alt="1797689827367" src="https://github.com/user-attachments/assets/332db812-cbff-4154-a5ff-3924b10ecf81" />
 
