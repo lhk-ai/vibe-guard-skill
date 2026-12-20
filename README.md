@@ -105,6 +105,5 @@ python3 skills/large-project-dev/scripts/check_file_lines.py .
 
 ## 版权与反馈
 
-* **作者**：林华楷
 * **开源协议**：本项目采用 [MIT License](LICENSE) 开源，欢迎自由使用、按习惯微调或分享给身边的朋友。
 * **问题反馈**：使用中遇到问题或有改进建议，欢迎在 [Issues](https://github.com/lhk-ai/vibe-guard-skill/issues) 提交反馈或发起 Pull Request。
