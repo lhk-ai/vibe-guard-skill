@@ -8,7 +8,8 @@
 
 ## 2. 环境与命令（AI 看，以仓库为准）
 - 形态/栈/环境：（主版本 + OS/包管理器）｜`.env` 变量名（禁写值）：`KEY_NAME`
-- 安装/启动/测试/构建：`<cmd>`｜Lint/Typecheck：`<cmd>`｜行数：`python3 scripts/check_file_lines.py .`
+- 安装/启动/测试/构建：`<cmd>`｜Lint/Typecheck：`<cmd>`
+- 行数：`python3 <技能目录>/scripts/check_file_lines.py .`（推荐<=300 / 最好<=500 / 禁超1000）
 
 ## 3. 目录与数据归属
 - 目录职责：（1 行 1 个）｜关键数据唯一写入者：（模块 -> 表/状态）
